@@ -1,4 +1,4 @@
-# Allo Service
+
 
 Laravel API, React frontend, MySQL, queue worker, and a local mail inbox. Docker is the only prerequisite. Run commands from this directory, where `compose.yaml` lives.
 
